@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Thumbnail Downloader | Premium Tool</title>
+    <meta name="description" content="YouTube動画のURLを入力するだけで、高画質な(maxresdefault)サムネイルを取得・ダウンロードできるプレミアムツールです。">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1 class="title">YouTube <span class="accent">Thumbnail</span> Downloader</h1>
+            <p class="subtitle">最高画質のサムネイルを瞬時に取得・保存</p>
+        </header>
+
+        <section class="search-box glass">
+            <div class="input-wrapper">
+                <input type="text" id="youtube-url" placeholder="https://www.youtube.com/watch?v=..." aria-label="YouTube URL">
+                <button id="get-thumbnail" class="btn-primary">
+                    <span class="btn-text">取得する</span>
+                    <div class="btn-shine"></div>
+                </button>
+            </div>
+            <p id="error-message" class="error-text hidden">有効なYouTubeのURLを入力してください。</p>
+        </section>
+
+        <section id="preview-section" class="preview-area hidden">
+            <div class="preview-card glass">
+                <div class="image-container">
+                    <img id="thumbnail-preview" src="" alt="Thumbnail Preview">
+                    <div class="image-overlay">
+                        <span class="badge">MAX RES</span>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button id="download-btn" class="btn-download">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        ダウンロード
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-to">
+            <p>使い方: YouTubeのURLをコピーして貼り付け、「取得する」をクリックするだけです。</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Premium YouTube Tools. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
